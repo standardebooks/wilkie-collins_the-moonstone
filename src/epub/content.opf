@@ -31,18 +31,18 @@
 		<dc:title id="title">The Moonstone</dc:title>
 		<meta property="file-as" refines="#title">Moonstone, The</meta>
 		<dc:subject id="subject-1">England--Fiction</dc:subject>
-		<dc:subject id="subject-2">Country homes--Fiction</dc:subject>
-		<dc:subject id="subject-3">Police--England--Fiction</dc:subject>
-		<dc:subject id="subject-4">Jewelry theft--Fiction</dc:subject>
-		<dc:subject id="subject-5">East Indians--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">Unknown</meta>
+		<dc:subject id="subject-2">Country homes--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008100220</meta>
+		<dc:subject id="subject-3">Police--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008108887</meta>
+		<dc:subject id="subject-4">Jewelry theft--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008106065</meta>
+		<dc:subject id="subject-5">East Indians--England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008102507</meta>
 		<meta property="schema:genre">Fiction</meta>
